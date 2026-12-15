@@ -1,0 +1,9 @@
+MẦM XANH SỐ — bản chạy thử có máy chủ và SQLite
+1. Cài Python 3.11 trở lên. Giải nén ZIP, mở Terminal trong thư mục.
+2. Chạy: python -m pip install -r requirements.txt
+3. Windows PowerShell: $env:ADMIN_EMAIL='email-cua-ban'; $env:ADMIN_PASSWORD='mat-khau-dai-rieng'; $env:SECRET_KEY='chuoi-ngau-nhien-dai-rieng'
+macOS/Linux: export ADMIN_EMAIL='email-cua-ban' ADMIN_PASSWORD='mat-khau-dai-rieng' SECRET_KEY='chuoi-ngau-nhien-dai-rieng'
+4. Chạy python app.py. Mở http://127.0.0.1:8000. Đăng nhập bằng tài khoản đã thiết lập. Cơ sở dữ liệu tự tạo trong data/site.db. Sao lưu cả thư mục data.
+5. Quản trị > Thêm nội dung: chọn HTML hoặc ZIP có index.html, hoặc URL HTTPS, chọn ảnh bìa, độ tuổi và chủ đề. Học liệu PDF/Word/PPT có nút tải. Chỉnh tên và giới thiệu trong Cài đặt.
+6. Đưa lên mạng: cần máy chủ Python có ổ đĩa bền vững, HTTPS, biến môi trường như trên và lệnh waitress-serve --listen=0.0.0.0:8000 app:app. Trỏ DNS tên miền theo hướng dẫn nhà cung cấp hosting. Chưa triển khai hosting trong gói này.
+7. Trước khi công khai: cần rà soát bảo mật, giới hạn đăng nhập, xác minh email, HTTPS, sao lưu, kiểm tra nội dung tải lên và cách ly game bằng tên miền riêng. Không sử dụng mật khẩu ví dụ. Bản thử chưa có quản lý quyền từng thành viên, chỉnh logo/banner/màu qua admin, thống kê truy cập/tải riêng, xem trước tài liệu, hoặc khôi phục mật khẩu. 12 trò chơi là bài mẫu một câu, không phải game hoàn chỉnh nhiều màn. URL ngoài có thể không cho nhúng. Đồ họa SVG/emoji là minh họa, không phải bộ ảnh 3D hoàn chỉnh.
